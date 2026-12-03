@@ -15,8 +15,8 @@ Isak, Thursday group
 
 ## Part 5
 ![Part 5](screenshots/05.png)
-![Part 5](screenshots/05-01.png)
-![Part 5](screenshots/05-02.png)
+![Part 5](screenshots/05-1.png)
+![Part 5](screenshots/05-2.png)
 
 ## Part 6
 ![Part 6](screenshots/06-cherry-pick.png)
